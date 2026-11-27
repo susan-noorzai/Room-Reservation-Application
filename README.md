@@ -5,13 +5,11 @@
 ### Home Page
 ![Home Page](./screenshots/home.png)
 
-### Room Management
-
-**Admin Page**
+### Admin Page
 
 ![Admin Page](./screenshots/admin_page.png)
 
-**Client Page**
+### Client Page
 **User Login Page**
 
 ![Client Page](./screenshots/client_page.png)

@@ -173,7 +173,7 @@ Screenshots of the application interface are provided below.
 ### Room Management
 ![Home Page](screenshots/admin_page.png)
 
-![Room Management](screenshots/client.png)
+![Room Management](screenshots/client_page.png)
 
 ### Room Reservation
 

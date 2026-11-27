@@ -179,8 +179,6 @@ Screenshots of the application interface are provided below.
 
 ![Room Reservation](screenshots/res.png)
 
-### User Registration
-
 ![User Registration](screenshots/reservation.png)
 
 ## 9. Running Tests

@@ -1,5 +1,28 @@
 # Room Reservation Application
 
+## Application Screenshots
+
+### Home Page
+![Home Page](./screenshots/home.png)
+
+### Room Management
+
+**Admin Page**
+
+![Admin Page](./screenshots/admin_page.png)
+
+**Client Page**
+
+![Client Page](./screenshots/client_page.png)
+
+### Room Reservation
+![Room Reservation](./screenshots/res.png)
+
+### User Registration
+![User Registration](./screenshots/reservation.png)
+
+---
+
 ## 1. Project Overview
 
 The **Room Reservation Application** is a Java-based web application designed to support room management and reservation workflows.
@@ -42,6 +65,14 @@ The repository contains the following project structure:
 
 ```text
 Room-Reservation-Application/
+│
+├── README.md
+├── screenshots/
+│   ├── home.png
+│   ├── admin_page.png
+│   ├── client_page.png
+│   ├── res.png
+│   └── reservation.png
 │
 ├── .vscode/
 │
@@ -163,25 +194,7 @@ Use the JDBC URL and connection settings specified in the application's configur
 
 The exact database connection details depend on the active application configuration.
 
-## 8. Application Screenshots
-
-Screenshots of the application interface are provided below.
-
-### Home Page
-![Room Reservation](screenshots/home.png)
-
-### Room Management
-![Home Page](screenshots/admin_page.png)
-
-![Room Management](screenshots/client_page.png)
-
-### Room Reservation
-
-![Room Reservation](screenshots/res.png)
-
-![User Registration](screenshots/reservation.png)
-
-## 9. Running Tests
+## 8. Running Tests
 
 To run tests for an individual module, navigate to that module's directory and execute the appropriate Maven command.
 
@@ -200,7 +213,7 @@ mvn test
 
 **Note:** The current demo test compilation has errors because some methods referenced by `RoomsServiceCircuitBreakerTest.java` are not present in the corresponding application classes. These issues need to be resolved before all tests can run successfully.
 
-## 10. Running Other Services
+## 9. Running Other Services
 
 The repository also contains separate modules for configuration, request routing, room management, reservation management, access control, event processing, and overlap handling.
 
@@ -220,7 +233,7 @@ mvn spring-boot:run
 
 The complete multi-service application may require multiple services to be running and correctly configured. Service startup order, ports, and dependencies should be checked in the individual module configurations.
 
-## 11. Troubleshooting
+## 10. Troubleshooting
 
 ### Java Version Issues
 
@@ -260,11 +273,11 @@ Check the following:
 - Required dependent services.
 - Application configuration files.
 
-## 12. Author
+## 11. Author
 
 **Susan Noorzai**
 
-## 13. Repository
+## 12. Repository
 
 GitHub Repository:
 

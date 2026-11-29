@@ -209,8 +209,6 @@ To test another Maven module, navigate to its directory and run:
 mvn test
 ```
 
-**Note:** The current demo test compilation has errors because some methods referenced by `RoomsServiceCircuitBreakerTest.java` are not present in the corresponding application classes. These issues need to be resolved before all tests can run successfully.
-
 ## 9. Running Other Services
 
 The repository also contains separate modules for configuration, request routing, room management, reservation management, access control, event processing, and overlap handling.
